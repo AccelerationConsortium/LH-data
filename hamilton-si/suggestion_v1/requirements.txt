@@ -1,0 +1,13 @@
+fastapi>=0.116.0
+uvicorn>=0.35.0
+pydantic>=2.11.0
+sqlalchemy>=2.0.41
+psycopg>=3.2.9
+python-dotenv>=1.0.0
+ax-platform>=1.2.4,<2
+mcp>=1.0
+numpy>=1.26
+pandas>=2.0
+pytest>=8.0.0
+# Optional, only for constructing robot plate resources:
+# pylabrobot

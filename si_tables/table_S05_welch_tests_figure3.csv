@@ -1,0 +1,9 @@
+﻿platform,volume_ul,metric,comparison,n_a,n_b,mean_a,mean_b,t_statistic,p_value
+N9,50.0,APD (%),System default vs Screening best,3,3,12.23,1.13,11.11,0.0013
+N9,50.0,Cycle time (s),System default vs Screening best,3,3,12.6,24.34,-176.25,3.2e-05
+N9,50.0,APD (%),System default vs Optimized best,3,3,12.23,0.39,13.43,0.0049
+N9,50.0,Cycle time (s),System default vs Optimized best,3,3,12.6,19.27,-101.42,9.7e-05
+STARlet,100.0,APD (%),System default vs Screening best,3,3,8.17,0.57,20.9,0.00018
+STARlet,100.0,Cycle time (s),System default vs Screening best,3,3,23.18,25.03,-38.14,0.00068
+STARlet,100.0,APD (%),System default vs Optimized best,3,3,8.17,0.53,27.18,1.6e-05
+STARlet,100.0,Cycle time (s),System default vs Optimized best,3,3,23.18,13.94,183.12,6.6e-06

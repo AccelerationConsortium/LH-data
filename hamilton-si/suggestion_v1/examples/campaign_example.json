@@ -1,0 +1,13 @@
+{
+  "name": "example_water_100ul",
+  "device_id": 1,
+  "liquid_id": 1,
+  "strategy_name": "screening_then_bayesian",
+  "objective_config": {
+    "target_volume_ul": 100.0
+  },
+  "override_config": {},
+  "metadata_json": {
+    "note": "Synthetic example. device_id and liquid_id must match rows in your database. seed_demo creates a demo device and a water liquid."
+  }
+}

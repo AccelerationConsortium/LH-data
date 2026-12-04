@@ -1,0 +1,7 @@
+liquid,campaign,trial,phase,aspirate_speed,aspirate_wait_s,dispense_speed,pre_asp_air_mL,blowout_mL,overaspirate_uL,post_retract_wait_s,APD_pct,CV_pct,cycle_time_s,transfers
+Water,water_SBT,28,optimization,30,0.0,11,0.0,0.0,6.2,0.0,0.39,0.18,19.3,3
+Ethanol,ethanol_SBT,35,inherited,14,11.6,13,0.131,0.012,0.04,0.0,1.44,0.18,29.7,3
+DMSO,dmso_SBT,34,inherited,2,0.0,23,0.047,0.0,3.42,0.0,0.44,0.13,18.7,3
+PVA-DMSO,pva_dmso_SBT,19,optimization,19,10.8,2,0.022,0.005,15.9,0.0,0.56,0.54,37.7,3
+2% alginate,alginate_SBT,5,screening,29,17.7,30,0.067,0.265,10.9,0.0,1.72,2.44,81.0,3
+100% glycerol,glycerol_SBT,38,inherited,25,23.1,15,0.088,0.131,28.37,5.0,1.16,1.09,59.9,3

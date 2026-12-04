@@ -1,0 +1,9 @@
+﻿parameter,unit,maximum_range_min,maximum_range_max,tested_min,tested_max,data_column
+Aspirate flow rate,µL/s,0.4,500,1,500,hardware_parameters_flow_rate_aspirate
+Dispense flow rate,µL/s,0.4,500,1,500,hardware_parameters_flow_rate_dispense
+Aspirate settling time,s,0,9.9,0,9.9,hardware_parameters_settling_time_aspirate
+Dispense settling time,s,0,9.9,0,9.9,hardware_parameters_settling_time_dispense
+Blowout air volume,µL,0,999.9,0,25,hardware_parameters_blow_out_air_volume
+Transport air volume,µL,0,50,0,25,hardware_parameters_transport_air_volume
+Swap speed,mm/s,0.3,160,0.3,160,hardware_parameters_swap_speed
+Overaspirate volume,µL,0,60,0,60,calibration_overaspirate_vol

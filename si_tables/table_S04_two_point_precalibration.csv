@@ -1,0 +1,7 @@
+﻿liquid,date,point1_overaspirate_uL,point1_volume_uL,point2_overaspirate_uL,point2_volume_uL,volume_efficiency,interpolated_overaspirate_uL,search_min_uL,search_max_uL
+Water,2026-05-25,6.3,53.34,1.46,48.987,0.899,2.587,0.746,23.2
+Ethanol,2026-06-02,1.7,51.415,-1.215,49.338,0.713,-0.286,-3.134,22.0
+DMSO,2026-05-27,5.8,52.303,1.997,48.606,0.972,3.431,0.3,22.4
+PVA-DMSO,2026-05-27,7.9,47.027,12.373,50.943,0.875,11.296,1.1,23.8
+2% alginate,2026-05-26,7.6,44.983,14.117,50.957,0.917,13.072,1.7,23.7
+100% glycerol,2026-06-03,19.4,45.0,25.9,49.36,0.671,26.854,3.0,30.374

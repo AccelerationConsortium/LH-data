@@ -1,0 +1,10 @@
+﻿Platform,Package,Version
+N9,Python,3.10 or later
+N9,ax-platform (Ax),0.4.3
+N9,BoTorch,0.12.0
+N9,GPyTorch,1.13
+N9,NumPy / pandas,1.26.4 / 2.2.3
+STARlet,ax-platform (Ax),1.2.4
+STARlet,BoTorch,0.17.2
+STARlet,GPyTorch,1.15.2
+STARlet,PyLabRobot,0.2.1

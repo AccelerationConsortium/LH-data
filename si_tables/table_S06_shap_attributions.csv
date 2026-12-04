@@ -1,0 +1,15 @@
+﻿Platform,Parameter,"Mean |SHAP| (APD, %)",Transfers,Trials
+N9,Overaspirate,8.131,288,98
+N9,Dispense speed,0.839,288,98
+N9,Pre-asp air,0.317,288,98
+N9,Aspirate speed,0.227,288,98
+N9,Aspirate wait,0.132,288,98
+N9,Blowout vol,0.357,288,98
+STARlet,Overaspirate,13.872,150,59
+STARlet,Aspirate flow,0.072,150,59
+STARlet,Dispense flow,0.075,150,59
+STARlet,Swap speed,0.084,150,59
+STARlet,Settle aspirate,0.678,150,59
+STARlet,Settle dispense,0.114,150,59
+STARlet,Blowout air,0.101,150,59
+STARlet,Transport air,0.23,150,59

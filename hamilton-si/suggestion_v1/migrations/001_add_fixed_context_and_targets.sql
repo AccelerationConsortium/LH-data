@@ -1,0 +1,3 @@
+ALTER TABLE suggestions ADD COLUMN IF NOT EXISTS target_index INTEGER;
+ALTER TABLE suggestions ADD COLUMN IF NOT EXISTS target_volume_ul NUMERIC;
+ALTER TABLE suggestions ADD COLUMN IF NOT EXISTS fixed_context JSONB NOT NULL DEFAULT '{}'::jsonb;

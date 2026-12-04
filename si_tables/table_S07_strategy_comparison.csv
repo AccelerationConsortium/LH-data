@@ -1,0 +1,19 @@
+﻿liquid,strategy,trials,transfers,trials_meeting_both_criteria,first_trial_meeting_both,transfers_at_first,best_trial,best_trial_phase,best_APD_pct,best_CV_pct,best_cycle_time_s
+Water,S,32,96,4,1,3,28,screening,1.13,1.05,24.3
+Water,SB,32,96,8,17,51,32,optimization,0.8,0.4,17.3
+Water,SBT,34,96,7,3,7,28,optimization,0.39,0.18,19.3
+Ethanol,S,32,96,4,5,15,29,screening,1.82,2.01,42.2
+Ethanol,SB,32,96,12,12,36,26,optimization,1.22,1.43,22.0
+Ethanol,SBT,35,96,5,9,20,10,calibration,1.32,0.62,29.7
+DMSO,S,32,96,3,6,18,14,screening,1.39,1.38,44.0
+DMSO,SB,32,96,12,8,24,18,optimization,0.3,0.1,25.1
+DMSO,SBT,34,96,9,10,24,34,inherited,0.44,0.13,18.7
+PVA-DMSO,S,32,96,4,1,3,1,screening,1.18,1.67,45.3
+PVA-DMSO,SB,32,96,3,5,15,15,optimization,1.11,1.57,31.9
+PVA-DMSO,SBT,34,94,7,4,10,19,optimization,0.56,0.54,37.7
+2% alginate,S,32,96,3,13,39,27,screening,0.59,0.69,41.9
+2% alginate,SB,29,87,1,1,3,1,screening,2.18,2.52,40.3
+2% alginate,SBT,36,94,3,5,13,5,screening,1.72,2.44,81.0
+100% glycerol,S,32,96,1,8,24,8,screening,2.6,1.5,75.7
+100% glycerol,SB,32,96,3,22,66,29,optimization,1.38,0.76,68.0
+100% glycerol,SBT,38,95,3,10,20,38,inherited,1.16,1.09,59.9

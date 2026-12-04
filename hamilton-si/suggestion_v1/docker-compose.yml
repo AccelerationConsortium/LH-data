@@ -1,0 +1,78 @@
+services:
+  postgres:
+    image: postgres:16
+    profiles: ["local-db"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-suggestion}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+      POSTGRES_DB: ${POSTGRES_DB:-suggestion}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - suggestion_v1_postgres_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-suggestion} -d ${POSTGRES_DB:-suggestion}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  suggestion_api:
+    container_name: suggestion_v1-api-1
+    build:
+      context: ..
+      dockerfile: suggestion_v1/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-suggestion}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+      POSTGRES_HOST: ${API_POSTGRES_HOST:-${POSTGRES_HOST:-127.0.0.1}}
+      POSTGRES_PORT: ${API_POSTGRES_PORT:-${POSTGRES_PORT:-5432}}
+      POSTGRES_DB: ${POSTGRES_DB:-suggestion}
+      POSTGRES_SCHEMA_V1: ${POSTGRES_SCHEMA_V1:-opt_v2}
+      SUGGESTION_V1_HOST: 0.0.0.0
+      SUGGESTION_V1_PORT: 8010
+      SUGGESTION_V1_RELOAD: "false"
+      SUGGESTION_V1_LOG_LEVEL: ${SUGGESTION_V1_LOG_LEVEL:-info}
+      SUGGESTION_V1_BO_MCP_SSE_URL: ${DOCKER_SUGGESTION_V1_BO_MCP_SSE_URL:-}
+      SUGGESTION_V1_BO_MCP_API_URL: ${DOCKER_SUGGESTION_V1_BO_MCP_API_URL:-}
+      SUGGESTION_V1_BO_MCP_API_KEY: ${DOCKER_SUGGESTION_V1_BO_MCP_API_KEY:-${SUGGESTION_V1_BO_MCP_API_KEY:-}}
+      SUGGESTION_V1_BO_MCP_OWNER_ID: ${DOCKER_SUGGESTION_V1_BO_MCP_OWNER_ID:-${SUGGESTION_V1_BO_MCP_OWNER_ID:-}}
+    ports:
+      - "8010:8010"
+
+  deck_api:
+    container_name: suggestion_v1-deck-api-1
+    build:
+      context: ..
+      dockerfile: suggestion_v1/Dockerfile
+    command: ["python", "-m", "suggestion_v1.run_deck_api"]
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DECK_API_HOST: 0.0.0.0
+      DECK_API_PORT: ${DECK_API_PORT:-8020}
+      POSTGRES_USER: ${POSTGRES_USER:-suggestion}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+      POSTGRES_HOST: ${API_POSTGRES_HOST:-${POSTGRES_HOST:-127.0.0.1}}
+      POSTGRES_PORT: ${API_POSTGRES_PORT:-${POSTGRES_PORT:-5432}}
+      POSTGRES_DB: ${POSTGRES_DB:-suggestion}
+      POSTGRES_SCHEMA_V1: ${POSTGRES_SCHEMA_V1:-opt_v2}
+      SUGGESTION_V1_RELOAD: "false"
+      SUGGESTION_V1_LOG_LEVEL: ${SUGGESTION_V1_LOG_LEVEL:-info}
+      SUGGESTION_V1_LH_POSTGRES_USER: ${SUGGESTION_V1_LH_POSTGRES_USER:-${POSTGRES_USER:-suggestion}}
+      SUGGESTION_V1_LH_POSTGRES_PASSWORD: ${SUGGESTION_V1_LH_POSTGRES_PASSWORD:-${POSTGRES_PASSWORD:-changeme}}
+      SUGGESTION_V1_LH_POSTGRES_HOST: ${SUGGESTION_V1_LH_POSTGRES_HOST:-${POSTGRES_HOST:-127.0.0.1}}
+      SUGGESTION_V1_LH_POSTGRES_PORT: ${SUGGESTION_V1_LH_POSTGRES_PORT:-${POSTGRES_PORT:-5432}}
+      SUGGESTION_V1_LH_POSTGRES_DB: ${SUGGESTION_V1_LH_POSTGRES_DB:-suggestion}
+    ports:
+      - "${DECK_API_PORT:-8020}:${DECK_API_PORT:-8020}"
+
+volumes:
+  suggestion_v1_postgres_data:

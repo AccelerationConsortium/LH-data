@@ -1,0 +1,7 @@
+.env
+.env.local
+__pycache__/
+.pytest_cache/
+*.pyc
+suggestion_v1/ui/node_modules/
+suggestion_v1/ui/.next/

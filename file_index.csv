@@ -1,0 +1,76 @@
+﻿file,rows,description,used_in
+data/literature_context/vendor_liquid_class_model_cutoffs.csv,2,Viscosity cut-offs drawn in Figure 1,Figure 1
+data/literature_context/vendor_liquid_class_model_liquids.csv,14,Viscosity ranges of the liquids and liquid categories drawn in Figure 1,Figure 1
+data/literature_context/vendor_liquid_class_model_vendors.csv,2,Vendor liquid-class coverage drawn in Figure 1,Figure 1
+data/n9/measurements/alginate__sobol_bayesian.csv,87,"N9, 2% sodium alginate, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/alginate__sobol_screening.csv,96,"N9, 2% sodium alginate, Sobol screening (S), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/alginate__tool_augmented_bayesian.csv,94,"N9, 2% sodium alginate, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 4A-D; Figure 6; Tables S7, S14"
+data/n9/measurements/dmso__sobol_bayesian.csv,96,"N9, DMSO, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/dmso__sobol_screening.csv,96,"N9, DMSO, Sobol screening (S), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/dmso__tool_augmented_bayesian.csv,96,"N9, DMSO, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 4A-D; Figure 6; Tables S7, S14"
+data/n9/measurements/ethanol__sobol_bayesian.csv,96,"N9, ethanol, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/ethanol__sobol_screening.csv,96,"N9, ethanol, Sobol screening (S), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/ethanol__tool_augmented_bayesian.csv,96,"N9, ethanol, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 4A-D; Figure 6; Tables S7, S14"
+data/n9/measurements/factory_default_baseline.csv,18,"N9 common baseline protocol, six liquids, 50 µL, individual transfers","Figures 3A-D, 3G, 4A-D; Table S11"
+data/n9/measurements/glycerol__sobol_bayesian.csv,96,"N9, 100% glycerol, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 5; Figure 6; Tables S7-S10, S14"
+data/n9/measurements/glycerol__sobol_screening.csv,96,"N9, 100% glycerol, Sobol screening (S), 50 µL, individual transfers","Figure 5; Figure 6; Tables S7-S10, S14"
+data/n9/measurements/glycerol__tool_augmented_bayesian.csv,95,"N9, 100% glycerol, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 5; Figure 4A-D; Figure 6; Tables S7-S10, S14"
+data/n9/measurements/pva_dmso__sobol_bayesian.csv,96,"N9, PVA-DMSO, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/pva_dmso__sobol_screening.csv,96,"N9, PVA-DMSO, Sobol screening (S), 50 µL, individual transfers","Figure 6; Tables S7, S14"
+data/n9/measurements/pva_dmso__tool_augmented_bayesian.csv,94,"N9, PVA-DMSO, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 4A-D; Figure 6; Tables S7, S14"
+data/n9/measurements/two_point_session_calibration.csv,252,"N9 two-point overaspirate adjustment and validation at 25-100 µL (2-4 June 2026), individual transfers",Figure 7; Table S13
+data/n9/measurements/water__sobol_bayesian.csv,96,"N9, water, Sobol + Bayesian optimization (SB), 50 µL, individual transfers","Figure 3E-F; Figure 6; Tables S7, S14"
+data/n9/measurements/water__sobol_screening.csv,96,"N9, water, Sobol screening (S), 50 µL, individual transfers","Figure 3E-F and 3A-D; Figure 6; Tables S7, S14"
+data/n9/measurements/water__tool_augmented_bayesian.csv,96,"N9, water, tool-augmented workflow (SBT), 50 µL, individual transfers","Figure 3E-F, 3A-D, 3G, 4A-D; Figure 6; Tables S7, S14"
+data/n9/protocols/baseline_parameter_notes.csv,6,Parameter values of the N9 common baseline protocol,Table S11
+data/n9/protocols/optimized_settings_by_campaign.csv,24,Selected parameter set and outcome of each N9 campaign,Figure 4E
+data/n9/protocols/reported_protocols_table2a.csv,6,The six N9 protocols reported in Table 2A,Table 2A
+data/n9/protocols/two_point_validation_summaries.csv,16,Two-point validation results per liquid and volume,Table S13
+data/n9/trial_summaries/alginate__sobol_bayesian.csv,29,"N9, 2% sodium alginate, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/alginate__sobol_screening.csv,32,"N9, 2% sodium alginate, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/alginate__tool_augmented_bayesian.csv,36,"N9, 2% sodium alginate, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/n9/trial_summaries/dmso__sobol_bayesian.csv,32,"N9, DMSO, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/dmso__sobol_screening.csv,32,"N9, DMSO, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/dmso__tool_augmented_bayesian.csv,34,"N9, DMSO, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/n9/trial_summaries/ethanol__sobol_bayesian.csv,32,"N9, ethanol, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/ethanol__sobol_screening.csv,32,"N9, ethanol, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/ethanol__tool_augmented_bayesian.csv,35,"N9, ethanol, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/n9/trial_summaries/factory_default_baseline.csv,6,"N9 common baseline protocol, one row per liquid",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/glycerol__sobol_bayesian.csv,32,"N9, 100% glycerol, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/glycerol__sobol_screening.csv,32,"N9, 100% glycerol, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/glycerol__tool_augmented_bayesian.csv,38,"N9, 100% glycerol, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/n9/trial_summaries/pva_dmso__sobol_bayesian.csv,32,"N9, PVA-DMSO, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/pva_dmso__sobol_screening.csv,32,"N9, PVA-DMSO, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/pva_dmso__tool_augmented_bayesian.csv,34,"N9, PVA-DMSO, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/n9/trial_summaries/two_point_session_calibration.csv,84,"N9 two-point sessions, one row per liquid, volume and point",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/water__sobol_bayesian.csv,32,"N9, water, Sobol + Bayesian optimization (SB), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/water__sobol_screening.csv,32,"N9, water, Sobol screening (S), 50 µL, one row per trial",Trial-level summary of the measurements file of the same name
+data/n9/trial_summaries/water__tool_augmented_bayesian.csv,34,"N9, water, tool-augmented workflow (SBT), 50 µL, one row per trial",Figure 4A-D (selection of the optimized trial)
+data/operator_benchmark/absorbance_standard_curves.csv,21,Operator benchmark: absorbance-to-volume standard curves,"Methods (absorbance-to-volume conversion, operator benchmark)"
+data/operator_benchmark/cv_statistics_by_volume.csv,11,Operator benchmark: median CV by liquid and volume,Manuscript text (operator benchmark)
+data/operator_benchmark/human_plate_measurements.csv,1574,"Operator benchmark: plate-reader absorbance per well, ten operators (numeric IDs)",Manuscript text (operator benchmark)
+data/operator_benchmark/robot_plate_measurements.csv,720,"Operator benchmark: plate-reader absorbance per well, robots",Manuscript text (operator benchmark)
+data/starlet/measurements/2026_06_02_water_calibration_70_100ul.csv,78,"STARlet, water calibration campaign, 70 and 100 µL (2 June 2026), individual transfers",Figure 3E-F
+data/starlet/measurements/2026_06_09_ethanol_default_vs_optimized.csv,24,"STARlet, ethanol, vendor default vs optimized protocol, four volumes (9 June 2026), individual transfers",Figure 4A-D; Table S12
+data/starlet/measurements/2026_06_09_glycerol_default_vs_optimized.csv,24,"STARlet, glycerol, vendor default vs optimized protocol, four volumes (9 June 2026), individual transfers",Figure 4A-D; Table S12
+data/starlet/measurements/2026_06_09_water_default_vs_optimized.csv,24,"STARlet, water, vendor default vs optimized protocol, four volumes (9 June 2026), individual transfers","Figures 3A-D, 4A-D; Table S12"
+data/starlet/measurements/undated_alginate_tool_augmented_screening.csv,21,"STARlet, 2% sodium alginate, tool-augmented campaign, 100 µL (acquisition date not recorded), individual transfers",Figure 4A-D
+data/starlet/measurements/undated_water_sobol_screening.csv,96,"STARlet, water Sobol screening, 100 µL (acquisition date not recorded), individual transfers",Figure 3A-F
+data/starlet/trial_summaries/2026_06_02_water_calibration_70_100ul.csv,39,"STARlet, water calibration campaign, 70 and 100 µL (2 June 2026), one row per trial",Trial-level summary of the measurements file of the same name
+data/starlet/trial_summaries/2026_06_09_ethanol_default_vs_optimized.csv,24,"STARlet, ethanol, vendor default vs optimized protocol, four volumes (9 June 2026), one row per trial",Trial-level summary of the measurements file of the same name
+data/starlet/trial_summaries/2026_06_09_glycerol_default_vs_optimized.csv,24,"STARlet, glycerol, vendor default vs optimized protocol, four volumes (9 June 2026), one row per trial",Trial-level summary of the measurements file of the same name
+data/starlet/trial_summaries/2026_06_09_water_default_vs_optimized.csv,24,"STARlet, water, vendor default vs optimized protocol, four volumes (9 June 2026), one row per trial",Trial-level summary of the measurements file of the same name
+data/starlet/trial_summaries/undated_alginate_tool_augmented_screening.csv,21,"STARlet, 2% sodium alginate, tool-augmented campaign, 100 µL (acquisition date not recorded), one row per trial",Trial-level summary of the measurements file of the same name
+data/starlet/trial_summaries/undated_water_sobol_screening.csv,32,"STARlet, water Sobol screening, 100 µL (acquisition date not recorded), one row per trial",Trial-level summary of the measurements file of the same name
+si_tables/table_S01_software_versions.csv,9,Source table for Supporting Information Table S1,Table S1
+si_tables/table_S02_n9_search_space.csv,11,Source table for Supporting Information Table S2,Table S2
+si_tables/table_S03_starlet_parameter_ranges.csv,8,Source table for Supporting Information Table S3,Table S3
+si_tables/table_S04_two_point_precalibration.csv,6,Source table for Supporting Information Table S4,Table S4
+si_tables/table_S05_welch_tests_figure3.csv,8,Source table for Supporting Information Table S5,Table S5
+si_tables/table_S06_shap_attributions.csv,14,Source table for Supporting Information Table S6,Table S6
+si_tables/table_S07_strategy_comparison.csv,18,Source table for Supporting Information Table S7,Table S7
+si_tables/table_S08-S10_glycerol_trials.csv,102,Source table for Supporting Information Table S8-S10,Table S8-S10
+si_tables/table_S11_n9_default_baseline.csv,6,Source table for Supporting Information Table S11,Table S11
+si_tables/table_S12_starlet_default_vs_optimized.csv,24,Source table for Supporting Information Table S12,Table S12
+si_tables/table_S13_volume_validation.csv,16,Source table for Supporting Information Table S13,Table S13
+si_tables/table_S14_environment.csv,18,Source table for Supporting Information Table S14,Table S14

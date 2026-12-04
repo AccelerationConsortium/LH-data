@@ -1,0 +1,7 @@
+﻿record_id,campaign,label,liquid,volume_target_ul,volume_measured_ul,duration_s
+r_16e938ecd85a8b0d62ad,baseline,disp_speed,10,,,
+r_7e03aeb33c2761c70acc,baseline,blowout,0,,,
+r_a037f311cbcb22b8e8d0,baseline,disp_wait_time,3,,,
+r_a07da00853babac6f4bd,baseline,asp_speed,10,,,
+r_f36579b83d87f0c5acad,baseline,pre_asp,0,,,
+r_f7efba3838ad9f60dc98,baseline,asp_wait_time,0,,,
